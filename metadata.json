@@ -1,0 +1,6 @@
+{
+  "name": "GrooveStream",
+  "description": "A responsive, Spotify-like music discovery application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
